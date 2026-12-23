@@ -1,6 +1,18 @@
 {
- "built": "2026-11-27",
+ "built": "2026-12-23",
  "photos": {
+  "AD": {
+   "v": "2026-12-23",
+   "file": "AD.jpg",
+   "w": 1200,
+   "h": 800,
+   "place": "Andorra",
+   "author": "Denys Kostyuchenko",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/a-scenic-view-of-a-winding-road-in-the-mountains-in_rJYWMbf4",
+   "sha1": "049f75d9289c98c54678077d0b0f5d10b0044072"
+  },
   "AE": {
    "v": "2026-11-27",
    "file": "AE.jpg",
@@ -37,6 +49,18 @@
    "source": "https://unsplash.com/photos/aerial-view-of-a-beautiful-tropical-beach-KqNY-MD-wRs",
    "sha1": "28c524b76cd2926c1cb816a14fe20fc730c8c5d0"
   },
+  "AL": {
+   "v": "2026-12-23",
+   "file": "AL.jpg",
+   "w": 1200,
+   "h": 800,
+   "place": "Ksamil",
+   "author": "Polina Rytova",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/red-boat-on-body-of-water-near-brown-wooden-foot-board-s8meKJ9iUT8",
+   "sha1": "55a65f0ccab63d43f7ad8edc8fc378edb268829c"
+  },
   "AM": {
    "v": "2026-11-26",
    "file": "AM.jpg",
@@ -60,6 +84,18 @@
    "licenseUrl": "https://unsplash.com/license",
    "source": "https://unsplash.com/photos/glacier-in-los-glaciares-national-park-santa-cruz-province-patagonia-argentina-5RFMPufTKPA",
    "sha1": "1ff7c012dccd5e5e4e6c6339a36fad26d792c6da"
+  },
+  "AT": {
+   "v": "2026-12-23",
+   "file": "AT.jpg",
+   "w": 1200,
+   "h": 900,
+   "place": "Hallstatt",
+   "author": "Hasmik Ghazaryan Olson",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/houses-near-body-of-water-and-mountain-during-daytime-LKBW3401d-0",
+   "sha1": "8aef9213130310b82bbad0059483323903176781"
   },
   "AU": {
    "v": "2026-11-27",
@@ -85,6 +121,18 @@
    "source": "https://unsplash.com/photos/brown-brick-building-during-daytime-AOWi0OXBUQo",
    "sha1": "265bcc00c431a140da59d7a1d6d4ae4dcef24d1d"
   },
+  "BA": {
+   "v": "2026-12-23",
+   "file": "BA.jpg",
+   "w": 1200,
+   "h": 798,
+   "place": "Old Bridge, Mostar",
+   "author": "Omer Nezih Gerek",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/white-and-brown-concrete-building-near-body-of-water-during-daytime-exffxNsNcng",
+   "sha1": "20ec42c798f8fb372475faa30b766edb3bcb5415"
+  },
   "BB": {
    "v": "2026-11-27",
    "file": "BB.jpg",
@@ -108,6 +156,30 @@
    "licenseUrl": "https://unsplash.com/license",
    "source": "https://unsplash.com/photos/lake-surrounded-with-tall-green-trees-qay3lNDSHzc",
    "sha1": "9fad79125f650494d04e9bee1f09475457c51c25"
+  },
+  "BE": {
+   "v": "2026-12-23",
+   "file": "BE.jpg",
+   "w": 1200,
+   "h": 900,
+   "place": "Bruges",
+   "author": "Despina Galani",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/brown-concrete-building-beside-river-during-daytime-5eMuDNuM08o",
+   "sha1": "c44d0120a4fb6429c4a2abc4f57d7b94142dc2b5"
+  },
+  "BG": {
+   "v": "2026-12-23",
+   "file": "BG.jpg",
+   "w": 1200,
+   "h": 675,
+   "place": "Rila Monastery",
+   "author": "Thomas Isbister",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/a-large-building-with-a-clock-tower-on-top-of-it-SrXAr5hf9q8",
+   "sha1": "9c8ab2536c06c6147c5374e56661cfd0a15621b5"
   },
   "BH": {
    "v": "2026-11-26",
@@ -180,6 +252,18 @@
    "licenseUrl": "https://unsplash.com/license",
    "source": "https://unsplash.com/photos/a-mountain-with-a-very-tall-building-on-top-of-it-zhVN71I8888",
    "sha1": "a444838bedfc25cd9d37116a867be29e93902dd4"
+  },
+  "BY": {
+   "v": "2026-12-23",
+   "file": "BY.jpg",
+   "w": 1200,
+   "h": 800,
+   "place": "Trinity Church, Mogilev",
+   "author": "Andrey Kukharenko",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/a-red-building-surrounded-by-trees-2sU3QHiQ3Fc",
+   "sha1": "059f67977696c78dbcfb0df96618c84db6b2260c"
   },
   "BZ": {
    "v": "2026-11-27",
@@ -264,6 +348,30 @@
    "licenseUrl": "https://unsplash.com/license",
    "source": "https://unsplash.com/photos/two-cars-parked-outside-building-4MTSE39Oqro",
    "sha1": "046a423c3a27ef26bae5fefbceb240d7519f87ff"
+  },
+  "CY": {
+   "v": "2026-12-23",
+   "file": "CY.jpg",
+   "w": 1200,
+   "h": 1600,
+   "place": "Aphrodite's Rock, Paphos",
+   "author": "Indre Kauneckyte",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/a-large-rock-sticking-out-of-the-ocean-lJSwd_rxI-k",
+   "sha1": "cf8e243210e2b21d1b59ee14be1b56ab43be2e0e"
+  },
+  "CZ": {
+   "v": "2026-12-23",
+   "file": "CZ.jpg",
+   "w": 1200,
+   "h": 800,
+   "place": "Charles Bridge, Prague",
+   "author": "Martin Krchnacek",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/gray-concrete-bridge-near-buildings-OyoaCpMCR0U",
+   "sha1": "3df1f159ce869209eb8747569aed4afcadacb1d7"
   },
   "DM": {
    "v": "2026-11-27",
@@ -396,6 +504,18 @@
    "licenseUrl": "https://unsplash.com/license",
    "source": "https://unsplash.com/photos/a-sculpture-of-a-man-on-a-horse-in-front-of-a-stone-wall-xcg-DwD_oVA",
    "sha1": "22113319387975e760680704dcda70395c75184f"
+  },
+  "HR": {
+   "v": "2026-12-23",
+   "file": "HR.jpg",
+   "w": 1200,
+   "h": 675,
+   "place": "Dubrovnik",
+   "author": "Ivan Ivankovic",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/white-and-red-concrete-houses-beside-sea-M0uDTaOUZmw",
+   "sha1": "179206a694f8b6a50069e96a9794d025459edc2c"
   },
   "HT": {
    "v": "2026-11-27",
