@@ -865,6 +865,18 @@
    "source": "https://unsplash.com/photos/a-view-of-a-city-with-a-mountain-in-the-background--hDvsPV_mQ0",
    "sha1": "58209ab11e722c7c9cd1dcc019711988f3959f6e"
   },
+  "LI": {
+   "v": "2026-12-24",
+   "file": "LI.jpg",
+   "w": 1200,
+   "h": 800,
+   "place": "Vaduz Castle",
+   "author": "Henrique Ferreira",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/castle-on-mountain-surrounded-by-trees-4CKnbVZ4Tew",
+   "sha1": "19ad0be422fd51c5cc50d9a0a139e90904821e46"
+  },
   "LK": {
    "v": "2026-11-27",
    "file": "LK.jpg",
@@ -876,6 +888,90 @@
    "licenseUrl": "https://unsplash.com/license",
    "source": "https://unsplash.com/photos/sigiriya-rock-fortress-in-sri-lanka-smUAKwMT8XA",
    "sha1": "03e1d76e4416fb9bd36a7add6031bb07269c55e4"
+  },
+  "LT": {
+   "v": "2026-12-24",
+   "file": "LT.jpg",
+   "w": 1200,
+   "h": 675,
+   "place": "Trakai Castle",
+   "author": "Gregory Atkats",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/a-boat-is-in-the-water-in-front-of-a-castle-CWDEuak4YUQ",
+   "sha1": "3f668c45629b668ec76a8227735e18b74c5d5773"
+  },
+  "LU": {
+   "v": "2026-12-24",
+   "file": "LU.jpg",
+   "w": 1200,
+   "h": 800,
+   "place": "Luxembourg City",
+   "author": "Cedric Letsch",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/aerial-view-of-old-town-at-sunset-FPdyoYNdvaM",
+   "sha1": "b8810f4ec919f6ddb47e3cf10027d3687d57423c"
+  },
+  "LV": {
+   "v": "2026-12-24",
+   "file": "LV.jpg",
+   "w": 1200,
+   "h": 1753,
+   "place": "Old Town, Riga",
+   "author": "Martti Salmi",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/a-view-of-a-city-with-a-clock-tower-GaKqMPll3rA",
+   "sha1": "f8f43d2eca4a159603d60437ef8a4a9ab44673d1"
+  },
+  "MC": {
+   "v": "2026-12-24",
+   "file": "MC.jpg",
+   "w": 1200,
+   "h": 800,
+   "place": "Monaco",
+   "author": "Maxime Vandenberge",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/a-city-with-a-body-of-water-and-mountains-in-the-background-JlY4UTcbUqw",
+   "sha1": "3a907e770d74436b972cfa46ac1ea5bb8846b5a6"
+  },
+  "MD": {
+   "v": "2026-12-24",
+   "file": "MD.jpg",
+   "w": 1200,
+   "h": 1641,
+   "place": "Orheiul Vechi",
+   "author": "Alexander Florea",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/brown-and-white-concrete-church-pq4gWPhE_r8",
+   "sha1": "176eeaf3853e0956a9612fc256758385a9b59466"
+  },
+  "ME": {
+   "v": "2026-12-24",
+   "file": "ME.jpg",
+   "w": 1200,
+   "h": 844,
+   "place": "Perast, Bay of Kotor",
+   "author": "Evgeny Matveev",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/a-boat-in-a-body-of-water-near-a-town-OLIWED92XNs",
+   "sha1": "04fd9e688e96f08817320e34913b745198d90be9"
+  },
+  "MK": {
+   "v": "2026-12-24",
+   "file": "MK.jpg",
+   "w": 1200,
+   "h": 800,
+   "place": "Church of St. John at Kaneo, Ohrid",
+   "author": "Kristijan Arsov",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/brown-concrete-building-near-body-of-water-during-daytime-cglvZ6SMKTY",
+   "sha1": "6ba873a5e0d3863f30e6fc85488ea0642cdc24a6"
   },
   "MM": {
    "v": "2026-11-27",
@@ -900,6 +996,18 @@
    "licenseUrl": "https://unsplash.com/license",
    "source": "https://unsplash.com/photos/white-tents-on-field-yhbanN00pb8",
    "sha1": "ac3c2aaab5915a81be8d576a69d05a6d9dcf267e"
+  },
+  "MT": {
+   "v": "2026-12-24",
+   "file": "MT.jpg",
+   "w": 1200,
+   "h": 900,
+   "place": "Valletta",
+   "author": "Sarolta Balog-Major",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/a-city-on-the-water-TIp6GCWYh5Y",
+   "sha1": "7bc78a0b62e48f8ab3bc1b6cf3dfaff051ff0018"
   },
   "MV": {
    "v": "2026-11-27",
@@ -948,6 +1056,18 @@
    "licenseUrl": "https://unsplash.com/license",
    "source": "https://unsplash.com/photos/green-trees-near-body-of-water-during-daytime-L_0CcU5Bh5M",
    "sha1": "2c5c9f2dc0191a673f02aa510d6489450a4c4986"
+  },
+  "NL": {
+   "v": "2026-12-24",
+   "file": "NL.jpg",
+   "w": 1200,
+   "h": 1018,
+   "place": "Amsterdam",
+   "author": "Gaurav Jain",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/bicycles-on-amsterdam-canal-bridge-2K2SR19RLg8",
+   "sha1": "1d34c45207fc69d06cb4eac0768d28777891248d"
   },
   "NP": {
    "v": "2026-11-27",
