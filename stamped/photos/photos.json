@@ -73,6 +73,18 @@
    "source": "https://unsplash.com/photos/an-old-castle-in-the-middle-of-a-field-1iCcIYpwHHo",
    "sha1": "e406fded340427a4336863b37b304eb9720aaf7c"
   },
+  "AO": {
+   "v": "2026-12-24",
+   "file": "AO.jpg",
+   "w": 1200,
+   "h": 899,
+   "place": "Miradouro da Lua",
+   "author": "Jorge Sá Pinheiro",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/aerial-photo-of-rocky-mountain-aLXA3hpX35Y",
+   "sha1": "ec816f37b75f97de5c68d4b6fcb5620230da78c8"
+  },
   "AR": {
    "v": "2026-11-27",
    "file": "AR.jpg",
@@ -169,6 +181,18 @@
    "source": "https://unsplash.com/photos/brown-concrete-building-beside-river-during-daytime-5eMuDNuM08o",
    "sha1": "c44d0120a4fb6429c4a2abc4f57d7b94142dc2b5"
   },
+  "BF": {
+   "v": "2026-12-24",
+   "file": "BF.jpg",
+   "w": 1200,
+   "h": 900,
+   "place": "Dry lake, Saaba",
+   "author": "YODA Adaman",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/brown-wooden-boat-on-brown-sand-during-daytime-8wuOLdN77A4",
+   "sha1": "5a907eaa44e8cddbee3d2d193b194f7a284b1b04"
+  },
   "BG": {
    "v": "2026-12-23",
    "file": "BG.jpg",
@@ -192,6 +216,30 @@
    "licenseUrl": "https://unsplash.com/license",
    "source": "https://unsplash.com/photos/an-archway-in-a-stone-building-with-a-person-standing-in-the-doorway-C8HlbB4AfOw",
    "sha1": "db572639b0cacc4464e5ce19e19e070b63d4df7d"
+  },
+  "BI": {
+   "v": "2026-12-24",
+   "file": "BI.jpg",
+   "w": 1200,
+   "h": 801,
+   "place": "Karera Waterfalls",
+   "author": "Augustine Tours",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/a-large-waterfall-with-a-tree-in-front-of-it-1pgtrM4GIKg",
+   "sha1": "7bec7a846d9d2d293f56784242761854baf917ab"
+  },
+  "BJ": {
+   "v": "2026-12-24",
+   "file": "BJ.jpg",
+   "w": 1200,
+   "h": 900,
+   "place": "Benin",
+   "author": "A F",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/a-boat-in-the-water-with-tonle-sap-in-the-background--C3khYunNMk",
+   "sha1": "79c29e574b8ce89cd2f3a85245fcd6b4720a415b"
   },
   "BN": {
    "v": "2026-11-26",
@@ -253,6 +301,18 @@
    "source": "https://unsplash.com/photos/a-mountain-with-a-very-tall-building-on-top-of-it-zhVN71I8888",
    "sha1": "a444838bedfc25cd9d37116a867be29e93902dd4"
   },
+  "BW": {
+   "v": "2026-12-24",
+   "file": "BW.jpg",
+   "w": 1200,
+   "h": 747,
+   "place": "Okavango River, Shakawe",
+   "author": "Wynand Uys",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/aerial-photography-of-body-of-water-4ZCA3xukIso",
+   "sha1": "6daddf02b86bf1d927249a7391543da0d37a3027"
+  },
   "BY": {
    "v": "2026-12-23",
    "file": "BY.jpg",
@@ -289,6 +349,30 @@
    "source": "https://unsplash.com/photos/scenery-of-mountain-oMneOBYhJxY",
    "sha1": "74ab6100a77b28597b4eaefca6f5a276e01073bb"
   },
+  "CD": {
+   "v": "2026-12-24",
+   "file": "CD.jpg",
+   "w": 1200,
+   "h": 826,
+   "place": "Mount Nyiragongo",
+   "author": "snap wander",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/molten-lava-and-smoke-on-volcano-WqD6yBHxLFg",
+   "sha1": "6f668991bc582a88d74e206ec954ed3d7e865fb8"
+  },
+  "CG": {
+   "v": "2026-12-24",
+   "file": "CG.jpg",
+   "w": 1200,
+   "h": 800,
+   "place": "Brazzaville",
+   "author": "Valdhy Mbemba",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/a-view-of-a-park-with-a-lot-of-trees-and-buildings-in-the-background-m92O8Mbxp4s",
+   "sha1": "686e5ff45349a8a1705bb06f923b8e6be35bbdf9"
+  },
   "CH": {
    "v": "2026-12-24",
    "file": "CH.jpg",
@@ -312,6 +396,18 @@
    "licenseUrl": "https://unsplash.com/license",
    "source": "https://unsplash.com/photos/a-mountain-range-with-a-lake-in-the-foreground-wgsu3WzFZ5c",
    "sha1": "0d0c0ea98ac6bbc97a45159832a530cf9e35b7cb"
+  },
+  "CM": {
+   "v": "2026-12-24",
+   "file": "CM.jpg",
+   "w": 1200,
+   "h": 675,
+   "place": "Bansoa",
+   "author": "Edouard TAMBA",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/green-trees-under-white-clouds-during-daytime-9ZFn__BKP_s",
+   "sha1": "a6d93ac1928e3eea90d399128017aa1e80c072be"
   },
   "CN": {
    "v": "2026-11-26",
@@ -360,6 +456,18 @@
    "licenseUrl": "https://unsplash.com/license",
    "source": "https://unsplash.com/photos/two-cars-parked-outside-building-4MTSE39Oqro",
    "sha1": "046a423c3a27ef26bae5fefbceb240d7519f87ff"
+  },
+  "CV": {
+   "v": "2026-12-24",
+   "file": "CV.jpg",
+   "w": 1200,
+   "h": 1600,
+   "place": "Cabo Verde",
+   "author": "Victor Svistunov",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/people-on-beach-during-daytime-1yIZMGQUuzk",
+   "sha1": "fb4fe789f2f303ee6775d2bd7b347b6c9ae249f5"
   },
   "CY": {
    "v": "2026-12-23",
@@ -432,6 +540,18 @@
    "licenseUrl": "https://unsplash.com/license",
    "source": "https://unsplash.com/photos/green-leafed-coconut-trees-1PwLUZwNmJQ",
    "sha1": "46e8f1186145074fd1f5c641a03ee4d044114885"
+  },
+  "DZ": {
+   "v": "2026-12-24",
+   "file": "DZ.jpg",
+   "w": 1200,
+   "h": 900,
+   "place": "Constantine",
+   "author": "Ahmed El Amine Nakib",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/white-concrete-building-on-top-of-mountain-during-daytime--sOS_rLimpQ",
+   "sha1": "a7c97de3ed9d48033610e2ba42c4b78b6b2f88f1"
   },
   "EC": {
    "v": "2026-11-27",
@@ -1416,6 +1536,18 @@
    "licenseUrl": "https://unsplash.com/license",
    "source": "https://unsplash.com/photos/brown-concrete-building-under-blue-sky-during-daytime-vi1fIqmbHP0",
    "sha1": "a557f37a7a4970a58ff189d739d16e2cea46f657"
+  },
+  "TD": {
+   "v": "2026-12-24",
+   "file": "TD.jpg",
+   "w": 1200,
+   "h": 1193,
+   "place": "Gweni-Fada Crater, Ennedi",
+   "author": "USGS",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/meteorite-impact-crater-in-the-ennedi-plateau-of-northern-chad-rCP0aBxhK-M",
+   "sha1": "64c2f1dce0cf668d8f2bfb6370fe695832ad2b8a"
   },
   "TH": {
    "v": "2026-11-27",
