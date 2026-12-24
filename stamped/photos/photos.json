@@ -289,6 +289,18 @@
    "source": "https://unsplash.com/photos/scenery-of-mountain-oMneOBYhJxY",
    "sha1": "74ab6100a77b28597b4eaefca6f5a276e01073bb"
   },
+  "CH": {
+   "v": "2026-12-24",
+   "file": "CH.jpg",
+   "w": 1200,
+   "h": 1800,
+   "place": "Matterhorn, Zermatt",
+   "author": "Nils Leonhardt",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/snow-covered-mountain-under-blue-sky-during-daytime-S3zopd8_5OY",
+   "sha1": "0f89cbdffa8230fe465466e34ac86645542d0875"
+  },
   "CL": {
    "v": "2026-11-27",
    "file": "CL.jpg",
@@ -457,6 +469,18 @@
    "source": "https://unsplash.com/photos/brown-pyramid-under-blue-sky-during-daytime-vqRMXgVtGXM",
    "sha1": "735e5ffb2ce472629a5f065fee54718d759390f3"
   },
+  "ES": {
+   "v": "2026-12-24",
+   "file": "ES.jpg",
+   "w": 1200,
+   "h": 800,
+   "place": "Alhambra, Granada",
+   "author": "Jorge Fernández Salas",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/brown-concrete-castle-surrounded-by-green-trees-during-daytime-zXxkdiBgHvA",
+   "sha1": "6f5b6a6339e9c78efbdd08046d14bc2dfe8df3ac"
+  },
   "FI": {
    "v": "2026-12-24",
    "file": "FI.jpg",
@@ -504,6 +528,18 @@
    "licenseUrl": "https://unsplash.com/license",
    "source": "https://unsplash.com/photos/eiffel-tower-paris-across-body-of-water-during-daytime-m-sVLnrjFxY",
    "sha1": "a8b8d5556b326c8204f5ceaba8021d242c443d4e"
+  },
+  "GB": {
+   "v": "2026-12-24",
+   "file": "GB.jpg",
+   "w": 1200,
+   "h": 800,
+   "place": "Tower Bridge, London",
+   "author": "Charles Postiaux",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/tower-bridge-and-london-skyscrapers-Q6UehpkBSnQ",
+   "sha1": "d6bd7dd8383d2f4c8914f21898d0c170404bf1d9"
   },
   "GD": {
    "v": "2026-11-27",
@@ -1069,6 +1105,18 @@
    "source": "https://unsplash.com/photos/bicycles-on-amsterdam-canal-bridge-2K2SR19RLg8",
    "sha1": "1d34c45207fc69d06cb4eac0768d28777891248d"
   },
+  "NO": {
+   "v": "2026-12-24",
+   "file": "NO.jpg",
+   "w": 1200,
+   "h": 799,
+   "place": "Geiranger",
+   "author": "admiratio",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/a-river-running-through-a-valley-between-mountains-p2D3wsu5pQM",
+   "sha1": "70f8c9d8ef6420bfbb6f118f76d396a7d82ee2f5"
+  },
   "NP": {
    "v": "2026-11-27",
    "file": "NP.jpg",
@@ -1165,6 +1213,18 @@
    "source": "https://unsplash.com/photos/aerial-photography-of-river-surrounded-by-mountains-8qCtP97jgoE",
    "sha1": "3d87d533f7c8cdffa234c96cbb32131e00c44543"
   },
+  "PL": {
+   "v": "2026-12-24",
+   "file": "PL.jpg",
+   "w": 1200,
+   "h": 800,
+   "place": "Old Town, Kraków",
+   "author": "Gabriella Bortolussi",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/brown-concrete-building-under-blue-sky-during-daytime-JK09P6ofbWc",
+   "sha1": "2750233d0ded903e2e2ff5763c01c54ad83f11f6"
+  },
   "PS": {
    "v": "2026-11-27",
    "file": "PS.jpg",
@@ -1176,6 +1236,18 @@
    "licenseUrl": "https://unsplash.com/license",
    "source": "https://unsplash.com/photos/brown-mountain-under-blue-sky-during-daytime-FvOsrwjVOzQ",
    "sha1": "a7358d416ce4c5376a3f09825420a4bd19b17a5b"
+  },
+  "PT": {
+   "v": "2026-12-24",
+   "file": "PT.jpg",
+   "w": 1200,
+   "h": 900,
+   "place": "Porto",
+   "author": "Ekin-Fidel Tanriverdi",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/brown-and-green-concrete-buildings-under-blue-sky-during-daytime-mVq5nE3Yahw",
+   "sha1": "4a20e970aa43dd1613ba73d13168eec0ecf557e2"
   },
   "PY": {
    "v": "2026-11-27",
@@ -1201,6 +1273,42 @@
    "source": "https://unsplash.com/photos/katara-towers-in-lusail-qatar-jJtqDVzozQY",
    "sha1": "9fa01ee21ddf193c31fbc8de14ecd289669aedd0"
   },
+  "RO": {
+   "v": "2026-12-24",
+   "file": "RO.jpg",
+   "w": 1200,
+   "h": 800,
+   "place": "Peleș Castle, Sinaia",
+   "author": "Reanimated Man X",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/a-large-castle-with-towers-on-top-of-a-hill-DE7I5KDnJic",
+   "sha1": "6764e27f203ed7385e4fa493a34879043e657b94"
+  },
+  "RS": {
+   "v": "2026-12-24",
+   "file": "RS.jpg",
+   "w": 1200,
+   "h": 900,
+   "place": "Golubac Fortress",
+   "author": "Anton Lukin",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/an-aerial-view-of-a-castle-in-the-middle-of-a-lake-20m49lNfWvE",
+   "sha1": "47a63b0c7f143cdf2c6d18d4e7cb52b956d618ec"
+  },
+  "RU": {
+   "v": "2026-12-24",
+   "file": "RU.jpg",
+   "w": 1200,
+   "h": 1500,
+   "place": "Saint Basil's Cathedral, Moscow",
+   "author": "Olga Nayda",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/a-large-building-with-a-lot-of-domes-on-top-of-it-6uFHvoXHNK4",
+   "sha1": "baeb2e0706e2deb1577071f6398aa6ebcb486e39"
+  },
   "SA": {
    "v": "2026-11-27",
    "file": "SA.jpg",
@@ -1213,6 +1321,18 @@
    "source": "https://unsplash.com/photos/a-large-rock-formation-in-the-middle-of-a-desert-0nKLqQFGq2s",
    "sha1": "811fad743f2136b9161da74dcc45ab80ddb26866"
   },
+  "SE": {
+   "v": "2026-12-24",
+   "file": "SE.jpg",
+   "w": 1200,
+   "h": 1600,
+   "place": "Stockholm",
+   "author": "Oscar Nord",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/brown-concrete-building-near-body-of-water-during-daytime-7WlEdxOy-QA",
+   "sha1": "c409c96c21d02cdaf36521a9b2f138ae6aa2d180"
+  },
   "SG": {
    "v": "2026-11-27",
    "file": "SG.jpg",
@@ -1224,6 +1344,42 @@
    "licenseUrl": "https://unsplash.com/license",
    "source": "https://unsplash.com/photos/marina-bay-sands-singapore-__cBlRzLSTg",
    "sha1": "3893b25fda621844883b9347a6917335f7a73397"
+  },
+  "SI": {
+   "v": "2026-12-24",
+   "file": "SI.jpg",
+   "w": 1200,
+   "h": 1756,
+   "place": "Lake Bled",
+   "author": "Neven Krcmarek",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/a-small-island-with-a-building-on-it-surrounded-by-trees-and-mountains-6gVdwi7qzAo",
+   "sha1": "3f7b2526fba9afd8d026fa8382958448f221a85d"
+  },
+  "SK": {
+   "v": "2026-12-24",
+   "file": "SK.jpg",
+   "w": 1200,
+   "h": 1500,
+   "place": "Bratislava",
+   "author": "Martin Katler",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/aerial-photography-of-buildings-6PwyzRpf13w",
+   "sha1": "0fcbb255012c7020853eca9e82ff523a46a22ea9"
+  },
+  "SM": {
+   "v": "2026-12-24",
+   "file": "SM.jpg",
+   "w": 1200,
+   "h": 675,
+   "place": "City of San Marino",
+   "author": "Matteo Panara",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/green-trees-on-mountain-during-daytime-zW0BxeyvF0w",
+   "sha1": "4609bfe54f6cbcb361c6cfe5608d5650069b9bf5"
   },
   "SR": {
    "v": "2026-11-27",
@@ -1345,6 +1501,18 @@
    "source": "https://unsplash.com/photos/brown-wooden-house-on-green-body-of-water-during-daytime-weJBleMT_CA",
    "sha1": "ce14bc5865d642a26fa9a8416600805e21acd3c7"
   },
+  "UA": {
+   "v": "2026-12-24",
+   "file": "UA.jpg",
+   "w": 1200,
+   "h": 899,
+   "place": "Kyiv",
+   "author": "Michael S",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/white-and-gold-church-under-blue-sky-during-daytime-UDXY2qW4tCo",
+   "sha1": "6b4aacb3abd3955c896dc44a9c74ed381e5b29ba"
+  },
   "US": {
    "v": "2026-11-27",
    "file": "US.jpg",
@@ -1380,6 +1548,18 @@
    "licenseUrl": "https://unsplash.com/license",
    "source": "https://unsplash.com/photos/a-large-building-with-many-pillars-and-arches-l3AwHYiUGG0",
    "sha1": "2eaf94fbe1cc8409f3e45aae1a3fe42db2286d95"
+  },
+  "VA": {
+   "v": "2026-12-24",
+   "file": "VA.jpg",
+   "w": 1200,
+   "h": 801,
+   "place": "St. Peter's Basilica",
+   "author": "Fabio Fistarol",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/st-peters-basilica-in-vatican-city-61rBB5NXuUw",
+   "sha1": "6c0b5960d29a5374b4ebfe3b8424f6f3afbb675e"
   },
   "VC": {
    "v": "2026-11-27",
