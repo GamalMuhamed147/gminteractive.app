@@ -1,5 +1,5 @@
 {
- "built": "2026-12-23",
+ "built": "2026-12-24",
  "photos": {
   "AD": {
    "v": "2026-12-23",
@@ -373,6 +373,30 @@
    "source": "https://unsplash.com/photos/gray-concrete-bridge-near-buildings-OyoaCpMCR0U",
    "sha1": "3df1f159ce869209eb8747569aed4afcadacb1d7"
   },
+  "DE": {
+   "v": "2026-12-24",
+   "file": "DE.jpg",
+   "w": 1200,
+   "h": 675,
+   "place": "Neuschwanstein Castle",
+   "author": "Felix",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/neuschwanstein-castle-germany-Au8KMj4JBDo",
+   "sha1": "b99767ee03f0fb0bd26a8b660322b78791fa058d"
+  },
+  "DK": {
+   "v": "2026-12-24",
+   "file": "DK.jpg",
+   "w": 1200,
+   "h": 1500,
+   "place": "Nyhavn, Copenhagen",
+   "author": "Daria Strategy",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/white-and-black-boat-near-the-dock-ag958znJIjg",
+   "sha1": "7fba8a17d614e0d7d695ead1df2243f3b719f451"
+  },
   "DM": {
    "v": "2026-11-27",
    "file": "DM.jpg",
@@ -409,6 +433,18 @@
    "source": "https://unsplash.com/photos/an-island-with-a-sandy-beach-and-blue-water-LJIjXgutX4g",
    "sha1": "5123ea873efe76083d15c7097ce274155f9f8113"
   },
+  "EE": {
+   "v": "2026-12-24",
+   "file": "EE.jpg",
+   "w": 1200,
+   "h": 800,
+   "place": "Old Town, Tallinn",
+   "author": "Rasmus Andersen",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/an-aerial-view-of-a-city-with-a-church-tower-L-uRLn4MOG0",
+   "sha1": "ae4f7daef9e0884480b675b157e76db86e801122"
+  },
   "EG": {
    "v": "2026-11-26",
    "file": "EG.jpg",
@@ -420,6 +456,18 @@
    "licenseUrl": "https://unsplash.com/license",
    "source": "https://unsplash.com/photos/brown-pyramid-under-blue-sky-during-daytime-vqRMXgVtGXM",
    "sha1": "735e5ffb2ce472629a5f065fee54718d759390f3"
+  },
+  "FI": {
+   "v": "2026-12-24",
+   "file": "FI.jpg",
+   "w": 1200,
+   "h": 800,
+   "place": "Helsinki Cathedral",
+   "author": "Tapio Haaja",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/helsinki-cathedral-above-waterfront-in-helsinki-bpDJvls-h-0",
+   "sha1": "87a6ec10029fdaba5fa3b59f023e9775e98188ad"
   },
   "FJ": {
    "v": "2026-11-27",
@@ -445,6 +493,18 @@
    "source": "https://unsplash.com/photos/white-and-green-coconut-tree-d779xu7rxQs",
    "sha1": "63280ad2a01cfa17abd072ea5addd5d184061bd1"
   },
+  "FR": {
+   "v": "2026-12-24",
+   "file": "FR.jpg",
+   "w": 1200,
+   "h": 2024,
+   "place": "Eiffel Tower, Paris",
+   "author": "Svetlana Gumerova",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/eiffel-tower-paris-across-body-of-water-during-daytime-m-sVLnrjFxY",
+   "sha1": "a8b8d5556b326c8204f5ceaba8021d242c443d4e"
+  },
   "GD": {
    "v": "2026-11-27",
    "file": "GD.jpg",
@@ -468,6 +528,18 @@
    "licenseUrl": "https://unsplash.com/license",
    "source": "https://unsplash.com/photos/gergeti-trinity-church-on-mountain-ridge-8bPJ0vagphw",
    "sha1": "ad711196864836552aacb9d3322b8f0dfa44758c"
+  },
+  "GR": {
+   "v": "2026-12-24",
+   "file": "GR.jpg",
+   "w": 1200,
+   "h": 831,
+   "place": "Santorini",
+   "author": "Pretty Pink",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/santorini-greece-kYxgm42SQso",
+   "sha1": "d797db26dfb230f820534173c6b19be9bba0b4fe"
   },
   "GT": {
    "v": "2026-11-27",
@@ -529,6 +601,18 @@
    "source": "https://unsplash.com/photos/white-and-brown-concrete-houses-near-green-trees-during-daytime-P8ZZ0aofrXI",
    "sha1": "b143adcc82847a8a1fbd6ad689e1df5020e31113"
   },
+  "HU": {
+   "v": "2026-12-24",
+   "file": "HU.jpg",
+   "w": 1200,
+   "h": 795,
+   "place": "Hungarian Parliament, Budapest",
+   "author": "Kate Kasiutich",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/cathedral-during-daytime-qnUg1rdnUlk",
+   "sha1": "1f23d67cb71ff6a80aa7a9af6369b8284038cbfc"
+  },
   "ID": {
    "v": "2026-11-26",
    "file": "ID.jpg",
@@ -540,6 +624,18 @@
    "licenseUrl": "https://unsplash.com/license",
    "source": "https://unsplash.com/photos/rice-terraces-in-tegelalang-bali--2WlTWZLnRc",
    "sha1": "5a1b9a11da4936aaec6f9cf363ac879e2fcc5028"
+  },
+  "IE": {
+   "v": "2026-12-24",
+   "file": "IE.jpg",
+   "w": 1200,
+   "h": 800,
+   "place": "Cliffs of Moher",
+   "author": "Jarek Skowron",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/green-grass-field-beside-body-of-water-under-cloudy-sky-during-daytime-Zf9bvJ6182k",
+   "sha1": "a4f64854e6b20a6a7d5e7b409e92de1696a6b145"
   },
   "IL": {
    "v": "2026-11-26",
@@ -588,6 +684,30 @@
    "licenseUrl": "https://unsplash.com/license",
    "source": "https://unsplash.com/photos/a-large-building-with-a-green-dome-on-top-of-it-YB6ko7oDVt0",
    "sha1": "6627871b99c156226e288efbc08623bb55cd4a45"
+  },
+  "IS": {
+   "v": "2026-12-24",
+   "file": "IS.jpg",
+   "w": 1200,
+   "h": 800,
+   "place": "Kirkjufell",
+   "author": "Yves Alarie",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/green-grass-field-near-waterfalls-under-cloudy-sky-during-daytime-t1N6iM0U9zc",
+   "sha1": "af33702562d923fc07195718e00a1571748c587a"
+  },
+  "IT": {
+   "v": "2026-12-24",
+   "file": "IT.jpg",
+   "w": 1200,
+   "h": 875,
+   "place": "Colosseum, Rome",
+   "author": "David Köhler",
+   "license": "Unsplash",
+   "licenseUrl": "https://unsplash.com/license",
+   "source": "https://unsplash.com/photos/colosseum-arena-photography-VFRTXGw1VjU",
+   "sha1": "9f02d20fea7f1c2a5dbbace6895cf97ed21e7842"
   },
   "JM": {
    "v": "2026-11-27",
